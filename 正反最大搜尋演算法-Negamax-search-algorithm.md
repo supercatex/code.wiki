@@ -9,7 +9,7 @@ F ( position p )
     else
         m := -ꝏ;
         for i := 1 to b do
-            t := -F ( pi );
+            t := - F ( pi );
             if t > m then
                 m := t;
 
@@ -20,4 +20,4 @@ h ( p )
     if depth of p is 0 or even then
         return f ( p );
     else 
-        return -f ( p );
+        return - f ( p );
