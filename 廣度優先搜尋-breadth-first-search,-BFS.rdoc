@@ -1,0 +1,13 @@
+BFS ( node N0 )
+    if the starting state N0 is a goal state then
+        return success;
+    Queue_Init ( Q );
+    EnQueue ( Q , N0 );
+    while Queue_Empty ( Q , N0 ) is FALSE do
+        N := DeQueue ( Q );
+        for each state Z in deeper ( N ) do
+            if Z is a goal state then
+                return success;
+            else
+                EnQueue ( Q , Z );
+    return fail;
