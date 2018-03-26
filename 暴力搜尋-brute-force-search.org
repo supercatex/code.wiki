@@ -1,3 +1,4 @@
+=
 Brute-Force (node N0)
 
 current := N0;
@@ -5,3 +6,4 @@ while true do
     if current is a goal then
         return success;
     current := a state that current can reach in one step;
+=
