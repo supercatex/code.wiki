@@ -1,4 +1,5 @@
 BFS ( node N0 )
+
     if the starting state N0 is a goal state then
         return success;
     Queue_Init ( Q );
