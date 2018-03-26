@@ -16,3 +16,10 @@ F ( position p , value alpha , value beta )
                 return m;
 
     return m;
+
+h ( p )
+
+    if depth of p is 0 or even then
+        return f ( p );
+    else 
+        return - f ( p );
