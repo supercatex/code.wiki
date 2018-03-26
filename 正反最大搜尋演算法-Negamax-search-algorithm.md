@@ -1,5 +1,4 @@
 F ( position p )
-
     if b = 0
         or depth reaches the cut-off threshold
         or time is running up
@@ -16,7 +15,6 @@ F ( position p )
     return m;
 
 h ( p )
-
     if depth of p is 0 or even then
         return f ( p );
     else 
