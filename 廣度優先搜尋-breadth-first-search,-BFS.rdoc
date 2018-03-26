@@ -2,6 +2,7 @@ BFS ( node N0 )
 
     if the starting state N0 is a goal state then
         return success;
+
     Queue_Init ( Q );
     EnQueue ( Q , N0 );
     while Queue_Empty ( Q , N0 ) is FALSE do
@@ -11,4 +12,5 @@ BFS ( node N0 )
                 return success;
             else
                 EnQueue ( Q , Z );
+
     return fail;
