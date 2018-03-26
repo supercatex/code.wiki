@@ -1,4 +1,4 @@
-Brute-Force (node N0)
+Brute-Force ( node N0 )
 
     current := N0;
     while true do
